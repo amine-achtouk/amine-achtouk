@@ -77,9 +77,6 @@ A backend project focused on workspace/task management, built with scalable stru
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 </p>
 <br />
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amine-achtouk&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amine-achtouk&theme=dark&hide_border=true" alt="GitHub Streak" width="48%" />
-</p>
+
 <p align="center"><i>"Simplicity is the ultimate sophistication."</i></p>
  
