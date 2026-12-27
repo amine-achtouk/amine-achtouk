@@ -22,8 +22,6 @@ I'm a Backend Developer focused on building solid, well-structured REST APIs usi
  
 ## 🚀 Projects
  
-## Featured projects
-
  ---
 **[Abrid](https://github.com/MedBuilds/abrid)**: a full-stack car rental platform (in development) where I'm **responsible for the backend**. The Laravel and MySQL REST API handles vehicle availability, price quotes, reservations, simulated card payments, reviews and an admin area.
 
