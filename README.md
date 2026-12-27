@@ -1,8 +1,7 @@
-# Hi, I'm Mohamed Amine 👋
+# Hi, I'm Mohamed Amine 
  
-<p align="center"> 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1200&color=3776AB&gradientColor=00ED64&gradientAngle=180&center=true&vCenter=true&width=500&lines=Backend+Developer;Node.js+%7C+Express+%7C+MongoDB;Building+APIs+that+scale" alt="Typing SVG" /> 
-</p>
+I'm a backend developer focused on building solid, well-structured REST APIs with Node.js, Express and MongoDB. I care about clean architecture, secure authentication and code that stays maintainable as a project grows. I'm currently learning NestJS and PostgreSQL.
+
 ## 👨‍💻 About Me
  
 I'm a Backend Developer focused on building solid, well-structured REST APIs using the **Node.js / Express / MongoDB** stack.
@@ -23,60 +22,39 @@ I'm a Backend Developer focused on building solid, well-structured REST APIs usi
  
 ## 🚀 Projects
  
-### 📋 Job Board API
-A backend API for managing job postings and applications, built with a clean separation of concerns.
-- Authentication & role-based access
-- Structured CRUD for jobs and applications
-- Organized service/repository layers
-**Tech:** Node.js, Express, MongoDB  
-🔗 [github.com/amine-achtouk/Job_Board_API](https://github.com/amine-achtouk/Job_Board_API)
+## Featured projects
+
+ ---
+**[Abrid](https://github.com/MedBuilds/abrid)**: a full-stack car rental platform (in development) where I'm **responsible for the backend**. The Laravel and MySQL REST API handles vehicle availability, price quotes, reservations, simulated card payments, reviews and an admin area.
+
+ ---
+**[Job Board API](https://github.com/amine-achtouk/Job_Board_API)**: a backend API for managing job postings and applications. It provides authentication, **role-based access control** and structured CRUD for jobs and applications. Built with Node.js, Express and MongoDB, with separate service and repository layers.
+
+ ---
+**[Workspace Pro](https://github.com/amine-achtouk/Workspace-Pro-Version)** is a Node.js, Express and MongoDB backend for workspace and task management, with a RESTful API and a modular, maintainable codebase.
  
+
 ---
  
-### 🗂️ Workspace Pro
-A backend project focused on workspace/task management, built with scalable structure in mind.
-- RESTful API design
-- Modular, maintainable codebase
-**Tech:** Node.js, Express, MongoDB  
-🔗 [github.com/amine-achtouk/Workspace-Pro-Version](https://github.com/amine-achtouk/Workspace-Pro-Version)
+## Stack
  
----
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
  
-## 🛠️ Currently Working On
-- Structuring backend projects the "Senior way": modules, services, repositories
-- Deepening my understanding of JWT auth, security (OWASP basics), and Redis caching
-- Practicing TypeScript to write safer, self-documenting backend code
----
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
  
-## 📚 Currently Learning
-- PHP fundamentals and the Laravel framework
-- TypeScript for backend development
-- System design basics for scalable APIs
----
+**Learning:**
  
-## ⚙️ Tech Stack
- 
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-</p>
-### Database & Tools
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-### 🌱 Learning
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-</p>
-<br />
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 <p align="center"><i>"Simplicity is the ultimate sophistication."</i></p>
  
